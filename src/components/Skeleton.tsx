@@ -1,6 +1,6 @@
 import { cn } from '../utils/cn';
 
-interface SkeletonProps extends React.HTMLAttributes<HTMLDivElement> {}
+interface SkeletonProps { className?: string }
 
 export function Skeleton({ className, ...props }: SkeletonProps) {
   return (

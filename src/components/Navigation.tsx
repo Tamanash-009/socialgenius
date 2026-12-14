@@ -11,8 +11,8 @@ export function Navigation({ state, setState }: NavigationProps) {
   const tabs = [
     { id: 'DASHBOARD', icon: Globe, label: 'Feed' },
     { id: 'ANALYTICS', icon: BarChart3, label: 'Metrics' },
-    { id: 'SCHEDULE', icon: Calendar, label: 'Calendar' },
-    { id: 'ACCOUNTS', icon: ShieldCheck, label: 'Profiles' }
+    { id: 'SCHEDULE', icon: Calendar, label: 'History' },
+    { id: 'ACCOUNTS', icon: ShieldCheck, label: 'Export' }
   ];
 
   if (state === 'INGESTION' || state === 'ANALYSIS') return null;

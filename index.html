@@ -6,7 +6,7 @@
     
     <!-- Primary Meta Tags -->
     <title>SocialGenius Enterprise | AI Content Co-Pilot for Creators</title>
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    
     <meta name="title" content="SocialGenius Enterprise | AI Content Co-Pilot for Creators" />
     <meta name="description" content="Generate high-converting content for LinkedIn and X in seconds. SocialGenius Enterprise learns your unique tone of voice and automates your social media growth." />
     
@@ -46,8 +46,31 @@
         "description": "AI-powered social media management and content generation platform."
       }
     </script>
-  </head>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%20width%3D%2288%22%20height%3D%2288%22%20aria-hidden%3D%22true%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2217%22%20fill%3D%22%23141023%22%2F%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23d1adff%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20stroke-width%3D%223.6%22%3E%3Cpath%20d%3D%22M16%2014h24a10%2010%200%200%201%200%2020H26a8%208%200%200%200%200%2016h19%20M15%2014v12l11-12%20M49%2050V39L38%2050%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E"/>
+<style>
+#brand-intro{position:fixed;inset:0;z-index:2147483646;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:15px;background:radial-gradient(ellipse at 50% 38%,#d1adff1c,transparent 51%),#141023;color:#fff;font:500 14px/1.35 system-ui,sans-serif;transition:opacity .32s,visibility .32s;animation:brandTimeout .25s 15s forwards}
+#brand-intro svg{box-shadow:0 18px 50px #d1adff18,0 0 0 1px #d1adff55;border-radius:26%;animation:brandDrift 1.8s ease-in-out infinite alternate}
+#brand-intro strong{font:720 clamp(27px,6vw,38px) system-ui,sans-serif;letter-spacing:-.035em;margin-top:6px}
+#brand-intro span{color:#d1adff;font:500 11px/1.45 ui-monospace,monospace;letter-spacing:.13em;text-transform:uppercase}
+#brand-intro i{width:138px;height:3px;border-radius:10px;background:#d1adff29;overflow:hidden;margin-top:12px}
+#brand-intro i:after{content:"";display:block;background:#d1adff;height:100%;width:44%;animation:brandSweep 1s ease-in-out infinite alternate}
+body:has(#root:not(:empty)) #brand-intro{opacity:0;visibility:hidden;pointer-events:none;animation:none}
+@keyframes brandTimeout{to{opacity:0;visibility:hidden}}
+@keyframes brandDrift{to{transform:translateY(-7px) rotate(3deg);box-shadow:0 12px 70px #d1adff30,0 0 0 1px #d1adff88}}
+@keyframes brandSweep{from{transform:translateX(-8%)}to{transform:translateX(138%)}}
+@keyframes panelArrival{from{opacity:.15;translate:0 9px}to{opacity:1;translate:0 0}}
+@media(prefers-reduced-motion:no-preference){
+:where(main,dialog[open],[role="dialog"],[role="status"]:not(#brand-intro),#ui-container,main>section,main>article,details[open]>:not(summary)){animation:panelArrival .34s cubic-bezier(.2,.75,.25,1)}
+:where(button,a[href],summary,input,textarea){transition:background-color .2s,color .2s,border-color .2s,box-shadow .2s,scale .17s}
+:where(button:enabled,a[href],summary):active{scale:.975}
+@media(hover:hover){:where(button:enabled,a[href]):hover{filter:brightness(1.09)}}
+}
+:where(button,a,input,textarea,summary):focus-visible{outline:3px solid #d1adff;outline-offset:3px;box-shadow:0 0 0 4px #141023}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+</style>
+</head>
   <body>
+  <div id="brand-intro" role="status"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="88" height="88" aria-hidden="true"><rect width="64" height="64" rx="17" fill="#141023"/><g fill="none" stroke="#d1adff" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6"><path d="M16 14h24a10 10 0 0 1 0 20H26a8 8 0 0 0 0 16h19 M15 14v12l11-12 M49 50V39L38 50"/></g></svg><strong>SocialGenius</strong><span>Opening the writing studio</span><i></i></div>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>

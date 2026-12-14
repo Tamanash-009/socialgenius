@@ -201,7 +201,7 @@ export default function Editor({ onBack }: { onBack: () => void }) {
             onClick={handleSave}
             className="glass-button !py-2.5 !px-6 flex items-center gap-2 bg-white/10 hover:bg-white/20"
           >
-            <Send className="w-4 h-4" /> Save & Schedule
+            <Send className="w-4 h-4" /> Save draft
           </button>
         </div>
       </div>
